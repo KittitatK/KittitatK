@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "login": "KittitatK",
+  "seed": "#61AFEF",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi there, I'm",
+    "name": "Kittitat Khantham",
+    "subtitle": "Software Engineering Student at RMUTL · Passionate Developer & Tech Explorer",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Chiang Mai, TH"
+      },
+      {
+        "icon": "school",
+        "label": "SE @ RMUTL"
+      },
+      {
+        "icon": "code",
+        "label": "Python · C · Web"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "school",
+        "label": "Kittitat Khantham (Champ) · Software Engineering Student at RMUTL"
+      },
+      {
+        "icon": "terminal",
+        "label": "Exploring Python, C, System Architecture & Modern Web Apps"
+      },
+      {
+        "icon": "deployed_code",
+        "label": "Creative 3D Modeling with Blender & Graphic Design with Photoshop"
+      },
+      {
+        "icon": "coffee",
+        "label": "\"Code is like humor. When you have to explain it, it's bad.\""
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:c",
+            "label": "C"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS3"
+          }
+        ]
+      },
+      {
+        "title": "Frameworks, Tools & Environments",
+        "items": [
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind CSS"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:vscode",
+            "label": "VS Code"
+          }
+        ]
+      },
+      {
+        "title": "Creative & Design",
+        "items": [
+          {
+            "icon": "brand:blender",
+            "label": "Blender"
+          },
+          {
+            "icon": "brand:photoshop",
+            "label": "Photoshop"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "ENGCC304",
+      "ENGSE204",
+      "ENGSE216",
+      "ENGSE611"
+    ],
+    "overrides": {
+      "ENGCC304": {
+        "text": "Core C programming fundamentals, algorithms, and structured problem solving.",
+        "icon": "brand:c",
+        "shape": "cookie"
+      },
+      "ENGSE204": {
+        "text": "Object-oriented software development and programming labs in Java.",
+        "icon": "brand:openjdk",
+        "shape": "clover"
+      },
+      "ENGSE216": {
+        "text": "Software engineering coursework, system architecture, and Java implementation.",
+        "icon": "brand:openjdk",
+        "shape": "sunny"
+      },
+      "ENGSE611": {
+        "text": "Modern web application development, HTML5 structure, and frontend design.",
+        "icon": "language",
+        "shape": "flower"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:kittiat.kh@live.rmutl.ac.th"
+      },
+      {
+        "icon": "brand:facebook",
+        "url": "https://fb.com/khantham.kittitat"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/KittitatK"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "mail",
+        "label": "Contact me",
+        "url": "mailto:kittiat.kh@live.rmutl.ac.th",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
